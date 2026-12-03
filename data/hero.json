@@ -1,7 +1,7 @@
 {
   "name": "Pranita Ashok Ghebad",
   "title": "Lead Engineer and Automation Developer: BPM, workflow automation and GenAI",
-  "summary": "8+ years delivering enterprise BPM solutions, workflow automation and application development across finance and technology, using Python, Appian, Flowable, Camunda and n8n, with hands-on work in Generative AI, LLMs and RAG. My proof-of-concept work has helped win multimillion-dollar projects.",
+  "summary": "8+ years delivering enterprise BPM solutions, workflow automation and application development across finance and technology, using Python, Appian, Flowable, Camunda and n8n, with hands-on work in Generative AI, LLMs and RAG. A proof of concept I led at LTI helped win a multimillion-dollar project.",
   "location": "Dallas, TX",
   "photo": {
     "src": "assets/images/pranita-ghebad.jpg",
@@ -44,6 +44,7 @@
   ],
   "social": {
     "github": "https://github.com/PranitaG14",
+    "linkedin": "https://www.linkedin.com/in/pranita-ghebad",
     "website": "https://pranitaghebad.netlify.app/",
     "email": "paghebad@gmail.com",
     "phone": "+1 (848) 391-3943"
