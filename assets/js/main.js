@@ -507,6 +507,22 @@
         c.prepend(cover);
       }
     }
+    // in a grid where some cards have a render above their diagram, a card with only a diagram
+    // shows its highlights in a window in the render's place, so every card has the same two
+    // windows and no diagram is stretched to the height of two
+    if (cards.some((c) => $('.kit-media--render', c))) {
+      for (const c of cards) {
+        if ($('.kit-media--render', c)) continue;
+        const fig = $('.kit-media--schematic', c);
+        const checks = $('.card-body .checks', c);
+        if (!fig || !checks || !checks.children.length) continue;
+        const win = el('div', 'window window--results');
+        win.append(dotsBar(), el('p', 'results-title', 'Key results'), checks);
+        checks.className = 'results';
+        fig.before(win);
+        c.classList.add('has-results');
+      }
+    }
     // "More projects" heads the grid only when featured cards stand above it
     const features = $$('[data-kit-list="featured"] > .feature').length;
     if (!features || !cards.length) $('.js-more')?.remove();
